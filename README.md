@@ -2,6 +2,10 @@
 
 IPv6 Map ist eine Karte des IPv6-Internets. Es geht nur um die Topologie und nicht um die Dienste. Die Idee ist zu zeigen, wie riesig das IPv6-Internet ist.
 
+## Über dieses Repository
+
+Dieses Repository wurde erstellt, um die Inhalte der Website https://linuxmc.tech zu dokumentieren und zu beschreiben, was die Website ist und wie sie funktioniert. Die Beziehung zwischen linuxmc.tech und IPv6-Map wird in der vollständigen Dokumentation erläutert, sobald die Website-Inhalte verfügbar sind.
+
 ## linuxmc.tech - Website Status
 
 **Status**: Die Website https://linuxmc.tech ist derzeit nicht erreichbar.
@@ -57,6 +61,12 @@ Falls Sie Zugang zu den Inhalten von linuxmc.tech haben oder weitere Information
 ## English Summary
 
 **Status**: The website https://linuxmc.tech is currently inaccessible.
+
+### About This Repository
+
+This repository was created to document and compile the contents of https://linuxmc.tech and describe what the website is and how it works. The relationship between linuxmc.tech and IPv6-Map will be explained in the complete documentation once the website content becomes available.
+
+### Current Situation
 
 The task was to summarize the contents of linuxmc.tech in this repository and describe what the website is and how it works. However, all attempts to access the website have failed due to DNS resolution errors.
 
